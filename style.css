@@ -1,0 +1,14 @@
+header{       
+    color:rgb(2, 31, 151);
+    background-color: rgb(113, 5, 156);
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+main{
+    color:rgb(42, 181, 17);
+    background-color:rgb(171, 5, 91);
+    max-width: 800px;
+    margin: 0 auto;
+}
